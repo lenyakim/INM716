@@ -1,0 +1,18 @@
+Nautilus_dalle
+: A hush of scholarly wonder fills the chamber—opulent, secretive, suspended between exploration and solitude. Brass gleams against deep navy shadows, while sapphire ocean light spills through thick glass, painting velvet and polished wood in shifting blue. The air feels cool and pressurized, touched by salt, metal, and the faint warmth of oil lamps. Somewhere beyond the hull: whale-song currents, distant creaks of iron, bubbling pressure, the soft tick of clocks, and the low mechanical pulse of a vessel gliding through abyssal dark.
+
+Nautilus_mj
+: A submerged cathedral of brass and glass, alive with curiosity and quiet obsession. Electric cyan from the surrounding sea pours through curved windows, colliding with amber lamplight and burnished metal in liquid reflections. The air feels cool, damp, and mineral-rich—salt clinging to skin, machinery radiating faint warmth beneath the chill. Echoes travel softly here: the hum of hidden engines, the groan of pressure against steel, glass tapping gently in its fittings, pages shifting in still air, and distant aquatic calls fading into blue.
+
+coral_dalle
+: A dreamlike wilderness of coral towers and silent discovery, where awe outweighs fear. Sunlight filters down in pale shafts of blue and silver, igniting crimson reefs, ivory branches, and bronze diving suits with a ghostly glow. The water feels cold, dense, and velvet-heavy, pressing gently against every movement, carrying the taste of salt and stone. Sound arrives muted and intimate: the slow rush of breath through valves, streams of rising bubbles, distant clicks from unseen creatures, and the soft scrape of boots across ancient seabed.
+
+coral_mj
+: An ancient blue silence stretches like a drowned cathedral, solemn and otherworldly. Pale shafts of filtered light descend through icy water, illuminating skeletal coral spires and shadowed figures in faded silver-blue. The world feels cold, weightless, and endlessly still—water pressing against the body like heavy silk, every motion slowed by depth. Sound is distant and hollow: the rhythm of breath through brass regulators, bubbles rising in soft chains, faint clicks from hidden life, and the muffled creak of a forgotten ocean forest.
+
+antarctic_dalle
+: A vast, glacial silence surrounds the vessel, equal parts isolation and wonder. Steel cuts through midnight water beneath cathedrals of ice, where pale blue light fractures across frozen ceilings and vanishes into abyssal black. The world feels bitterly cold, sharp in the lungs, with the pressure of deep water pressing from every side. Sound is sparse and immense: the low thrum of engines, sonar pulses fading into darkness, ice groaning overhead, hull plates whispering under strain, and distant cracks echoing through frozen depths.
+
+antarctic_mj
+: A frozen labyrinth of blue shadow and fractured light, tense with endurance and discovery. Icy walls glow in layers of cobalt, silver, and ghost-white, every surface sharp as glass and ancient as stone. The cold feels absolute—dry, biting, almost metallic—while the pressure of enclosed water turns every movement deliberate. Sound fractures through the silence in bursts: propellers churning beneath ice, the hiss of compressed air, crystals cracking in distant chambers, and the groan of steel brushing against a world of frozen teeth.
+

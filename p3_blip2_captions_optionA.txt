@@ -1,0 +1,14 @@
+OPTION A: Guided Prompt, OPT-2.7b
+
+=== THE NAUTILUS INTERIOR ===
+DALL·E 3:   Question: Describe the atmosphere, lighting, and mood of this image in detail. Answer: the room is dark, the lighting is dim, and the mood is somber
+Midjourney: Question: Describe the atmosphere, lighting, and mood of this image in detail. Answer: The atmosphere is dark, the lighting is dim, and the mood is somber
+
+=== THE CORAL KINGDOM ===
+DALL·E 3:   Question: Describe the atmosphere, lighting, and mood of this image in detail. Answer: this is an image of two people standing in front of a coral reef. The image is in black and white, and the two people are wearing scuba gear. The coral reef is in the background, and the two people are standing in front of it. The two people are looking at each other, and the coral reef is in the foreground. The two people are looking at each other, and the coral reef is in the foreground. The two people are looking at each other, and the coral
+Midjourney: Question: Describe the atmosphere, lighting, and mood of this image in detail. Answer: The image is a painting of a forest of trees, with a man standing in the middle of the forest. The man is wearing a white shirt and dark pants. He is standing in the middle of the forest, surrounded by trees. He is looking at something in the distance. The man is standing in the middle of the forest, surrounded by trees. He is looking at something in the distance. The man is wearing a white shirt and dark pants. He is standing in the middle of the forest
+
+=== UNDER THE ANTARCTIC ICE ===
+DALL·E 3:   Question: Describe the atmosphere, lighting, and mood of this image in detail. Answer: This is a scene from the movie 'the shining' in which the titanic is sinking into the ocean. The titanic is sinking into the ocean. The titanic is sinking into the ocean. The titanic is sinking into the ocean. The titanic is sinking into the ocean. The titanic is sinking into the ocean. The titanic is sinking into the ocean. The titanic is sinking into the ocean. The titanic is sinking into the ocean. The titanic is sinking into
+Midjourney: Question: Describe the atmosphere, lighting, and mood of this image in detail. Answer: This is a painting of a ship in an ice cave. The ship is in the middle of the cave and is surrounded by ice and snow. The ship is in the middle of the cave and is surrounded by ice and snow. The ship is in the middle of the cave and is surrounded by ice and snow. The ship is in the middle of the cave and is surrounded by ice and snow. The ship is in the middle of the cave and is surrounded by ice and snow. The ship is
+
